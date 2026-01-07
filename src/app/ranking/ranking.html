@@ -1,0 +1,18 @@
+<h1>Ranking de alumnos</h1>
+
+<form (ngSubmit)="agregarAlumno()">
+  <input
+    type="text"
+    placeholder="Nombre del alumno"
+    [(ngModel)]="nuevoNombre"
+    name="nombreAlumno" />
+  <button type="submit">Añadir alumno</button>
+</form>
+
+<app-lista-alumnos
+  [alumnos]="alumnos"
+  (cambiarPuntos)="cambiarPuntos($event.id, $event.delta)">
+</app-lista-alumnos>
+
+
+

@@ -1,0 +1,7 @@
+<ul>
+  <li *ngFor="let alumno of alumnos">
+    <span>{{ alumno.nombre }} - {{ alumno.puntos }} puntos</span>
+    <button type="button" (click)="subirPuntos(alumno.id)">+</button>
+    <button type="button" (click)="bajarPuntos(alumno.id)">-</button>
+  </li>
+</ul>
